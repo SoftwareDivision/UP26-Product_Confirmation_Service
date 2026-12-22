@@ -1,0 +1,20 @@
+# Visual Studio / .NET build artifacts
+bin/
+obj/
+packages/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.pdb
+*.tmp
+
+# Runtime logs
+Logs/
+*ErrorLog*.txt
+db_error_log.txt
+
+# Local editor/agent tooling
+.agent/
